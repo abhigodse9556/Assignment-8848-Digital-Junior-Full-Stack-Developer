@@ -39,6 +39,76 @@ python-assignment/
 - **Transactions Page**: Issue and return books with filters
 - **Import Page**: Import books from Frappe API with filters
 
+## Screenshots
+
+### Books Management
+
+#### Books List View
+
+![Books List](screenshots/books/books.png)
+
+#### Search Books by Title
+
+![Search by Title](screenshots/books/books_search_by_title.png)
+
+#### Search Books by Author
+
+![Search by Author](screenshots/books/books_search_by_author.png)
+
+#### Add Book Form
+
+![Add Book](screenshots/books/books_add_form.png)
+
+#### Edit Book Form
+
+![Edit Book](screenshots/books/books_edit_form.png)
+
+### Members Management
+
+#### Members List View
+
+![Members List](screenshots/members/members.png)
+
+#### Add Member Form
+
+![Add Member](screenshots/members/members_add_form.png)
+
+#### Edit Member Form
+
+![Edit Member](screenshots/members/members_edit_form.png)
+
+### Transactions Management
+
+#### All Transactions View
+
+![All Transactions](screenshots/transactions/transactions.png)
+
+#### Active Transactions
+
+![Active Transactions](screenshots/transactions/transactions_active.png)
+
+#### Returned Transactions
+
+![Returned Transactions](screenshots/transactions/transactions_returned.png)
+
+#### Issue Book Form
+
+![Issue Book](screenshots/transactions/transactions_issue_book_form.png)
+
+#### Return Book Form
+
+![Return Book](screenshots/transactions/transactions_return_book_form.png)
+
+### Import Books from Frappe API
+
+#### Import Books Page
+
+![Import Books](screenshots/import_books/import_books.png)
+
+#### Import Books from Frappe API
+
+![Import from Frappe](screenshots/import_books/import_books_from_frappe.png)
+
 ## Setup Instructions
 
 ### Backend Setup
